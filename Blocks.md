@@ -1,0 +1,2 @@
+# Steamer
+- Uses water and [Burnable Crystal](https://github.com/wolfieboy09/TheWorldOfMagic/wiki/Items#burnable-crystal) to create steam, that then creates [Raw Cloudium](https://github.com/wolfieboy09/TheWorldOfMagic/wiki/Items#raw-cloudium)
