@@ -14,6 +14,14 @@ Anything in **`** is in the code of the mod
 
 # Ores
 ## Cloudium
+### Raw Cloudium
+  - When mined from Cloudium Ore or comes from the steamer
+
+### Cloudium Ore
+  - Naturally generates **only** in Levatated Heights
+
+
+### Cloudium
 - Found **ONLY** in Levitated Heights
 - Can be mined with a **diamond pick** or above
 - Can also be created using the Steamer
